@@ -10,7 +10,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/ethereum/go-bigmodexpfix/src/internal/diff"
+	"github.com/sila-chain/go-bigmodexpfix/src/internal/diff"
 )
 
 var generateFlag = flag.Bool("generate", false, "generate files")

@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ethereum/go-bigmodexpfix/src/internal/testenv"
+	"github.com/sila-chain/go-bigmodexpfix/src/internal/testenv"
 )
 
 // Tests that the linker is able to remove references to Float, Rat,

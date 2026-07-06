@@ -15,7 +15,7 @@ import (
 	"testing"
 	"testing/quick"
 
-	"github.com/ethereum/go-bigmodexpfix/src/internal/testenv"
+	"github.com/sila-chain/go-bigmodexpfix/src/internal/testenv"
 )
 
 func isNormalized(x *Int) bool {

@@ -1,4 +1,4 @@
-module github.com/ethereum/go-bigmodexpfix
+module github.com/sila-chain/go-bigmodexpfix
 
 go 1.24.0
 

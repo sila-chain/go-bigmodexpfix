@@ -10,7 +10,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ethereum/go-bigmodexpfix/src/internal/byteorder"
+	"github.com/sila-chain/go-bigmodexpfix/src/internal/byteorder"
 )
 
 // Gob codec version. Permits backward-compatible changes to the encoding.
